@@ -15,7 +15,7 @@ Useful for anyone learning about electronics components, especially in the conte
 5. The table is sortable by clicking on the column headers.
 6. Detailed information includes a simplified drawing, schematic symbol, and relevant notes.
 7. The reference is designed to be accessible and user-friendly, with clear visuals and concise descriptions.
-8. You can find the online version of this reference at [ESP32 component reference](https://marcelstoer.github.io/ESP32-component-reference/).
+8. You can find the online version of this reference at [ESP32 component reference](https://marcello-calabrese.github.io/Electronics-Components/).
 
 ## License
 
