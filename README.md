@@ -18,4 +18,5 @@ Useful for anyone learning about electronics components, especially in the conte
 8. You can find the online version of this reference at [ESP32 component reference](https://marcelstoer.github.io/ESP32-component-reference/).
 
 ## License
+
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
