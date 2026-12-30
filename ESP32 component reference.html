@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ESP32 component reference</title>
+<meta name="description" content="An interactive reference table of electronic components used with ESP32 and IoT projects. Filter by category, search, sort, and open a row to see what to check before choosing a part and where it appears in the source video.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+<h1>Components to know for ESP32 and IoT</h1>
+<p class="sub">Tap a component name for what to check and its ESP32 use.</p>
+<div class="bar"><input id="q" type="search" placeholder="Search, e.g. noise, relay, 3.3 V" aria-label="Search components"></div>
+<div class="bar" id="chips"></div>
+<p class="count" id="count" aria-live="polite"></p>
+<table>
+<thead><tr id="head"></tr></thead>
+<tbody id="rows"></tbody>
+</table>
+<p class="note">Pictures are simplified drawings, and real packages and colours vary. Symbols use the US style (IEC draws a resistor as a box). The ferrite bead has no single agreed symbol, and ICs, sensors and modules are shown as labelled blocks. The TVS symbol is the two-way type.</p>
+
+</main>
+<script src="component-data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
