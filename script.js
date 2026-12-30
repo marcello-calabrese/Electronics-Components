@@ -118,7 +118,9 @@ Object.assign(SYM,{
 49:S("M6 34H26M54 34H74M28 34L52 18")+O(28,34,2.5,"currentColor")+O(52,34,2.5,"currentColor"),
 50:S("M8 28H28M28 16V40M34 18H46V38H34zM52 16V40M52 28H72"),
 51:blk("SDA","SCL","RTC"),52:blk("MOSI","MISO","SD"),53:blk("SPI","ANT","LoRa"),54:blk("TX","RX","GPS")});
-const svg=(body,label,cls)=>`<svg class="${cls}" viewBox="0 0 80 56" role="img" aria-label="${label}">${body}</svg>`;
+// The label can come from the database, so escape it before it goes into HTML.
+const esc=s=>String(s).replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;");
+const svg=(body="",label,cls)=>`<svg class="${cls}" viewBox="0 0 80 56" role="img" aria-label="${esc(label)}">${body}</svg>`;
 let cat="all",key=0,dir=1;const open=new Set;
 const $=i=>document.getElementById(i);
 const cols=[["#",0],["Picture"],["Symbol"],["Component",1],["Category",2],["What it does",3]];
